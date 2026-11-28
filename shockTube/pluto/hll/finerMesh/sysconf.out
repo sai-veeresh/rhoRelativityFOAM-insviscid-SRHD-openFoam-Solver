@@ -1,0 +1,12 @@
+USER           = unknown
+WORKING_DIR    = /mnt/d/RRF/pluto/hll/finerMesh
+SYSTEM_NAME    = Linux
+NODE_NAME      = DESKTOP-5CHJ2SC
+RELEASE        = 6.18.58.1-microsoft-standard-WSL2
+ARCH           = x86_64
+BYTE_ORDER     = little
+VERSION        = #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026
+PLUTO_DIR      = /home/veeresh/PLUTO
+PLUTO_VERSION  = 2026)"
+C_COMPILER     = gcc
+MPI_C_COMPILER = mpicc

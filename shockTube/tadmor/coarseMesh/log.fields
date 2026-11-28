@@ -1,0 +1,46 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2606                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _481094f-20260618 OPENFOAM=2606 version=2606
+Arch   : "LSB;label=32;scalar=64"
+Exec   : setFields
+Date   : Nov 19 2026
+Time   : 05:41:30
+Host   : DESKTOP-5CHJ2SC
+PID    : 1213
+I/O    : uncollated
+Case   : /mnt/d/RRF/tadmor/coarseMesh
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+memory pool : not available
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+
+--> FOAM Warning : allowSystemOperations : Allowing user-supplied system call operations.
+                   This can be a security risk if running untrusted cases
+                   through e.g. 'coded' on-the-fly-compilation functionality.
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+Reading setFieldsDict
+
+Setting volume field default values
+    - set internal values of volVectorField: U = (0 0 0)
+    - set internal values of volScalarField: T = 1.333
+    - set internal values of volScalarField: p = 13.33
+
+Setting field region values
+
+    Adding cells with centre within boxes 1((0 -1 -1) (5 1 1))
+    Selected 2000/4000 cells
+    - set internal values of volScalarField: T = 1e-06
+    - set internal values of volScalarField: p = 1e-06
+
+End
+
