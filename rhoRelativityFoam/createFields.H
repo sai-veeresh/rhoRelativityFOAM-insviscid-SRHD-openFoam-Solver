@@ -1,4 +1,28 @@
 /*---------------------------------------------------------------------------*\
+/*---------------------------------------------------------------------------*\
+Application
+    rhoRelativityFoam
+
+Description
+    Density-based solver for inviscid special relativistic hydrodynamics
+    (SRHD), derived from rhoCentralFoam.
+
+Copyright
+    Copyright (C) 2026 Sai Veeresh Bandi
+
+License
+    This file is part of rhoRelativityFoam, a derivative work of OpenFOAM.
+
+    rhoRelativityFoam is free software: you can redistribute it and/or
+    modify it under the terms of the GNU General Public License as
+    published by the Free Software Foundation, either version 3 of the
+    License, or (at your option) any later version.
+
+    rhoRelativityFoam is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+    General Public License for more details.
+\*---------------------------------------------------------------------------*/
 The relativistic solver uses variables :
 1. rho = density 
 2. U= relativistic velocity 
@@ -6,7 +30,7 @@ The relativistic solver uses variables :
 4. p = pressure
 5. tau = relativistic energy 
 6. hSR = enthalpy 
- for the speed light we can use this alos 
+ for the speed light we can use this also
  const dimensionedScalar c2 
 (
     "c2",
