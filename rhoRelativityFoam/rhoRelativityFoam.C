@@ -8,36 +8,30 @@
     Copyright (C) 2011-2016 OpenFOAM Foundation
     Copyright (C) 2021-2025 OpenCFD Ltd.
 -------------------------------------------------------------------------------
-License
-    This file is part of OpenFOAM.
-
-    OpenFOAM is free software: you can redistribute it and/or modify it
-    under the terms of the GNU General Public License as published by
-    the Free Software Foundation, either version 3 of the License, or
-    (at your option) any later version.
-
-    OpenFOAM is distributed in the hope that it will be useful, but WITHOUT
-    ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
-    FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
-    for more details.
-
-    You should have received a copy of the GNU General Public License
-    along with OpenFOAM.  If not, see <http://www.gnu.org/licenses/>.
-
+/*---------------------------------------------------------------------------*\
 Application
     rhoRelativityFoam
 
-Group
-    grpCompressibleSolvers
-
 Description
-    Density-based compressible and relativistic  flow solver based on
-    central-upwind schemes of Kurganov and Tadmor with
-    support for mesh-motion and topology changes.
-Additional points 
-1. this solver is a base solver for my mfuture endevors for writing solvers in openfoam for astrophysical fluids 
-2. if you are using this cite my github 
-Thank you 
+    Density-based solver for inviscid special relativistic hydrodynamics
+    (SRHD), derived from rhoCentralFoam.
+
+Copyright
+    Copyright (C) 2026 Sai Veeresh Bandi
+
+License
+    This file is part of rhoRelativityFoam, a derivative work of OpenFOAM.
+
+    rhoRelativityFoam is free software: you can redistribute it and/or
+    modify it under the terms of the GNU General Public License as
+    published by the Free Software Foundation, either version 3 of the
+    License, or (at your option) any later version.
+
+    rhoRelativityFoam is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+    General Public License for more details.
+\*---------------------------------------------------------------------------*/
 \*---------------------------------------------------------------------------*/
 
 #include "fvCFD.H"
