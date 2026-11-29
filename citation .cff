@@ -10,7 +10,6 @@ authors:
     given-names: "Sai Veeresh"
     # orcid: "https://orcid.org/0000-0000-0000-0000"
 repository-code: "https://github.com/sai-veeresh/rhoRelativityFOAM-insviscid-SRHD-openFoam-Solver"
-# doi: "10.5281/zenodo.XXXXXXX"   # add after the Zenodo release
 abstract: >-
   rhoRelativityFoam is a density-based solver for inviscid special
   relativistic hydrodynamics (SRHD) built on OpenFOAM, derived from
